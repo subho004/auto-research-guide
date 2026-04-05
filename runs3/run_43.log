@@ -1,0 +1,97 @@
+=== STDOUT ===
+{
+  "accuracy": 0.8100558659217877,
+  "precision": 0.7464788732394366,
+  "recall": 0.7681159420289855,
+  "f1": 0.7571428571428571,
+  "balanced_accuracy": 0.8022397891963109,
+  "roc_auc": 0.8648221343873518,
+  "selected_model": "gradient_boosting_stronger",
+  "decision_threshold": 0.4395
+}
+
+=== STDERR ===
+INFO:__main__:Starting main training run
+INFO:__main__:Loading dataset from Titanic-Dataset.csv
+INFO:__main__:Beginning candidate model evaluation (count=39)
+INFO:__main__:Evaluating candidate logreg_balanced on training data with 712 samples
+INFO:__main__:Candidate=logreg_balanced threshold=0.500 metrics={"accuracy": 0.8216292134831461, "precision": 0.7664233576642335, "recall": 0.7692307692307693, "f1": 0.7678244972577697, "balanced_accuracy": 0.8117224461188015, "roc_auc": 0.8865637020534515}
+INFO:__main__:Evaluating candidate logreg_l1_balanced on training data with 712 samples
+INFO:__main__:Candidate=logreg_l1_balanced threshold=0.558 metrics={"accuracy": 0.8146067415730337, "precision": 0.7601476014760148, "recall": 0.7545787545787546, "f1": 0.7573529411764706, "balanced_accuracy": 0.803257486628785, "roc_auc": 0.8649444708670222}
+INFO:__main__:Evaluating candidate logreg_l2_balanced on training data with 712 samples
+INFO:__main__:Candidate=logreg_l2_balanced threshold=0.425 metrics={"accuracy": 0.8286516853932584, "precision": 0.7559322033898305, "recall": 0.8168498168498168, "f1": 0.7852112676056338, "balanced_accuracy": 0.8264203526162524, "roc_auc": 0.8887414787186996}
+INFO:__main__:Evaluating candidate logreg_l2_balanced_mid on training data with 712 samples
+INFO:__main__:Candidate=logreg_l2_balanced_mid threshold=0.408 metrics={"accuracy": 0.8328651685393258, "precision": 0.7566666666666667, "recall": 0.8315018315018315, "f1": 0.7923211169284468, "balanced_accuracy": 0.8326074077782506, "roc_auc": 0.8884494397022872}
+INFO:__main__:Evaluating candidate logreg_l2_balanced_high on training data with 712 samples
+INFO:__main__:Candidate=logreg_l2_balanced_high threshold=0.455 metrics={"accuracy": 0.8286516853932584, "precision": 0.7725631768953068, "recall": 0.7838827838827839, "f1": 0.7781818181818182, "balanced_accuracy": 0.8201874056088179, "roc_auc": 0.8866304538286315}
+INFO:__main__:Evaluating candidate logreg_l2_soft on training data with 712 samples
+INFO:__main__:Candidate=logreg_l2_soft threshold=0.444 metrics={"accuracy": 0.824438202247191, "precision": 0.7551724137931034, "recall": 0.8021978021978022, "f1": 0.7779751332149201, "balanced_accuracy": 0.8202332974542542, "roc_auc": 0.8881740886296694}
+INFO:__main__:Evaluating candidate random_forest_balanced on training data with 712 samples
+INFO:__main__:Candidate=random_forest_balanced threshold=0.506 metrics={"accuracy": 0.8314606741573034, "precision": 0.7665505226480837, "recall": 0.8058608058608059, "f1": 0.7857142857142857, "balanced_accuracy": 0.8266206079417925, "roc_auc": 0.8812235600390499}
+INFO:__main__:Evaluating candidate random_forest_mid on training data with 712 samples
+INFO:__main__:Candidate=random_forest_mid threshold=0.484 metrics={"accuracy": 0.8370786516853933, "precision": 0.7697594501718213, "recall": 0.8205128205128205, "f1": 0.7943262411347518, "balanced_accuracy": 0.8339466152677998, "roc_auc": 0.883618279973633}
+INFO:__main__:Evaluating candidate extra_trees_balanced on training data with 712 samples
+INFO:__main__:Candidate=extra_trees_balanced threshold=0.490 metrics={"accuracy": 0.8300561797752809, "precision": 0.7638888888888888, "recall": 0.8058608058608059, "f1": 0.7843137254901961, "balanced_accuracy": 0.8254816557777833, "roc_auc": 0.8836599998331205}
+INFO:__main__:Evaluating candidate extra_trees_mid on training data with 712 samples
+INFO:__main__:Candidate=extra_trees_mid threshold=0.489 metrics={"accuracy": 0.8314606741573034, "precision": 0.7628865979381443, "recall": 0.8131868131868132, "f1": 0.7872340425531915, "balanced_accuracy": 0.8280057072767779, "roc_auc": 0.8846946523484107}
+INFO:__main__:Evaluating candidate gradient_boosting on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting threshold=0.374 metrics={"accuracy": 0.8384831460674157, "precision": 0.7651006711409396, "recall": 0.8351648351648352, "f1": 0.7985989492119089, "balanced_accuracy": 0.8378557661017798, "roc_auc": 0.8935392625597636}
+INFO:__main__:Evaluating candidate gradient_boosting_mid on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_mid threshold=0.384 metrics={"accuracy": 0.8384831460674157, "precision": 0.7668918918918919, "recall": 0.8315018315018315, "f1": 0.7978910369068541, "balanced_accuracy": 0.837163216434287, "roc_auc": 0.8919288759835456}
+INFO:__main__:Evaluating candidate gradient_boosting_mid_plus on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_mid_plus threshold=0.379 metrics={"accuracy": 0.8398876404494382, "precision": 0.7713310580204779, "recall": 0.8278388278388278, "f1": 0.7985865724381626, "balanced_accuracy": 0.8376096189308034, "roc_auc": 0.8924462022411909}
+INFO:__main__:Evaluating candidate gradient_boosting_stronger on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_stronger threshold=0.440 metrics={"accuracy": 0.8426966292134831, "precision": 0.7970479704797048, "recall": 0.7912087912087912, "f1": 0.7941176470588235, "balanced_accuracy": 0.8329620265838944, "roc_auc": 0.8916660408687744}
+INFO:__main__:Evaluating candidate gradient_boosting_stronger_alt on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_stronger_alt threshold=0.424 metrics={"accuracy": 0.8398876404494382, "precision": 0.7933579335793358, "recall": 0.7875457875457875, "f1": 0.7904411764705882, "balanced_accuracy": 0.8299915725883835, "roc_auc": 0.8931178919789399}
+INFO:__main__:Evaluating candidate gradient_boosting_deeper on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_deeper threshold=0.410 metrics={"accuracy": 0.8328651685393258, "precision": 0.7830882352941176, "recall": 0.7802197802197802, "f1": 0.781651376146789, "balanced_accuracy": 0.8229117124333525, "roc_auc": 0.8938104416464325}
+INFO:__main__:Evaluating candidate gradient_boosting_balanced_edge on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_balanced_edge threshold=0.428 metrics={"accuracy": 0.8356741573033708, "precision": 0.7910447761194029, "recall": 0.7765567765567766, "f1": 0.7837338262476895, "balanced_accuracy": 0.824497067093878, "roc_auc": 0.8944737874122839}
+INFO:__main__:Evaluating candidate gradient_boosting_balanced_plus on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_balanced_plus threshold=0.440 metrics={"accuracy": 0.8398876404494382, "precision": 0.7955390334572491, "recall": 0.7838827838827839, "f1": 0.7896678966789668, "balanced_accuracy": 0.8292990229208907, "roc_auc": 0.8934099309953525}
+INFO:__main__:Evaluating candidate gradient_boosting_smooth on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_smooth threshold=0.441 metrics={"accuracy": 0.8370786516853933, "precision": 0.79182156133829, "recall": 0.7802197802197802, "f1": 0.7859778597785978, "balanced_accuracy": 0.8263285689253799, "roc_auc": 0.8932764274449924}
+INFO:__main__:Evaluating candidate adaboost on training data with 712 samples
+INFO:__main__:Candidate=adaboost threshold=0.441 metrics={"accuracy": 0.8033707865168539, "precision": 0.740072202166065, "recall": 0.7509157509157509, "f1": 0.7454545454545455, "balanced_accuracy": 0.7934533196492195, "roc_auc": 0.8663295702020075}
+INFO:__main__:Evaluating candidate soft_voting_logreg_tree_mid on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_logreg_tree_mid threshold=0.438 metrics={"accuracy": 0.8342696629213483, "precision": 0.764505119453925, "recall": 0.8205128205128205, "f1": 0.7915194346289752, "balanced_accuracy": 0.8316687109397816, "roc_auc": 0.8915700851919531}
+INFO:__main__:Evaluating candidate soft_voting_balanced_blend on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_balanced_blend threshold=0.469 metrics={"accuracy": 0.8314606741573034, "precision": 0.7703180212014135, "recall": 0.7985347985347986, "f1": 0.7841726618705036, "balanced_accuracy": 0.8252355086068071, "roc_auc": 0.8908441596368705}
+INFO:__main__:Evaluating candidate soft_voting_gb_core on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_gb_core threshold=0.441 metrics={"accuracy": 0.8328651685393258, "precision": 0.7730496453900709, "recall": 0.7985347985347986, "f1": 0.7855855855855856, "balanced_accuracy": 0.8263744607708161, "roc_auc": 0.8932889434028387}
+INFO:__main__:Evaluating candidate soft_voting_gb_logreg on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_gb_logreg threshold=0.464 metrics={"accuracy": 0.8300561797752809, "precision": 0.7773722627737226, "recall": 0.7802197802197802, "f1": 0.7787934186471663, "balanced_accuracy": 0.8206338081053344, "roc_auc": 0.8929551845269383}
+INFO:__main__:Evaluating candidate soft_voting_balanced_core on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_balanced_core threshold=0.455 metrics={"accuracy": 0.8342696629213483, "precision": 0.7719298245614035, "recall": 0.8058608058608059, "f1": 0.7885304659498208, "balanced_accuracy": 0.8288985122698107, "roc_auc": 0.8910193830467178}
+INFO:__main__:Evaluating candidate soft_voting_mid_stable on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_mid_stable threshold=0.451 metrics={"accuracy": 0.8328651685393258, "precision": 0.7711267605633803, "recall": 0.8021978021978022, "f1": 0.7863554757630161, "balanced_accuracy": 0.8270670104383089, "roc_auc": 0.8923961384098059}
+INFO:__main__:Evaluating candidate soft_voting_precision_recall on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_precision_recall threshold=0.456 metrics={"accuracy": 0.8342696629213483, "precision": 0.7758007117437722, "recall": 0.7985347985347986, "f1": 0.7870036101083032, "balanced_accuracy": 0.8275134129348253, "roc_auc": 0.8923877944379083}
+INFO:__main__:Evaluating candidate soft_voting_gb_edge on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_gb_edge threshold=0.418 metrics={"accuracy": 0.8356741573033708, "precision": 0.7671232876712328, "recall": 0.8205128205128205, "f1": 0.7929203539823009, "balanced_accuracy": 0.8328076631037906, "roc_auc": 0.8937395178853038}
+INFO:__main__:Evaluating candidate soft_voting_best_mix on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_best_mix threshold=0.444 metrics={"accuracy": 0.8314606741573034, "precision": 0.7665505226480837, "recall": 0.8058608058608059, "f1": 0.7857142857142857, "balanced_accuracy": 0.8266206079417925, "roc_auc": 0.892813337004681}
+INFO:__main__:Evaluating candidate soft_voting_balanced_plus on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_balanced_plus threshold=0.461 metrics={"accuracy": 0.8300561797752809, "precision": 0.7753623188405797, "recall": 0.7838827838827839, "f1": 0.7795992714025501, "balanced_accuracy": 0.821326357772827, "roc_auc": 0.8935476065316612}
+INFO:__main__:Evaluating candidate soft_voting_balanced_hybrid on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_balanced_hybrid threshold=0.484 metrics={"accuracy": 0.8300561797752809, "precision": 0.7714285714285715, "recall": 0.7912087912087912, "f1": 0.7811934900542495, "balanced_accuracy": 0.8227114571078125, "roc_auc": 0.8904770248733802}
+INFO:__main__:Evaluating candidate soft_voting_gb_mid_plus_focus on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_gb_mid_plus_focus threshold=0.458 metrics={"accuracy": 0.8342696629213483, "precision": 0.7818181818181819, "recall": 0.7875457875457875, "f1": 0.7846715328467153, "balanced_accuracy": 0.8254357639323471, "roc_auc": 0.8936227022787387}
+INFO:__main__:Evaluating candidate soft_voting_stable_balanced on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_stable_balanced threshold=0.475 metrics={"accuracy": 0.8300561797752809, "precision": 0.7794117647058824, "recall": 0.7765567765567766, "f1": 0.7779816513761468, "balanced_accuracy": 0.8199412584378416, "roc_auc": 0.8918120603769806}
+INFO:__main__:Evaluating candidate soft_voting_gb_mid_plus_precision on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_gb_mid_plus_precision threshold=0.446 metrics={"accuracy": 0.8328651685393258, "precision": 0.7769784172661871, "recall": 0.7912087912087912, "f1": 0.7840290381125227, "balanced_accuracy": 0.8249893614358307, "roc_auc": 0.8934891987283786}
+INFO:__main__:Evaluating candidate soft_voting_balanced_ensemble_plus on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_balanced_ensemble_plus threshold=0.470 metrics={"accuracy": 0.8342696629213483, "precision": 0.7758007117437722, "recall": 0.7985347985347986, "f1": 0.7870036101083032, "balanced_accuracy": 0.8275134129348253, "roc_auc": 0.8915283653324656}
+INFO:__main__:Evaluating candidate soft_voting_gb_stable_plus on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_gb_stable_plus threshold=0.434 metrics={"accuracy": 0.8328651685393258, "precision": 0.7711267605633803, "recall": 0.8021978021978022, "f1": 0.7863554757630161, "balanced_accuracy": 0.8270670104383089, "roc_auc": 0.8932889434028386}
+INFO:__main__:Evaluating candidate soft_voting_gb_stronger_blend on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_gb_stronger_blend threshold=0.440 metrics={"accuracy": 0.8314606741573034, "precision": 0.7703180212014135, "recall": 0.7985347985347986, "f1": 0.7841726618705036, "balanced_accuracy": 0.8252355086068071, "roc_auc": 0.8932388795714536}
+INFO:__main__:Evaluating candidate soft_voting_balanced_frontier on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_balanced_frontier threshold=0.478 metrics={"accuracy": 0.8342696629213483, "precision": 0.7881040892193308, "recall": 0.7765567765567766, "f1": 0.7822878228782287, "balanced_accuracy": 0.823358114929869, "roc_auc": 0.8930469682178112}
+INFO:__main__:Evaluating candidate soft_voting_recall_stable on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_recall_stable threshold=0.449 metrics={"accuracy": 0.8328651685393258, "precision": 0.7673611111111112, "recall": 0.8095238095238095, "f1": 0.7878787878787878, "balanced_accuracy": 0.8284521097732943, "roc_auc": 0.8923126986908309}
+INFO:__main__:Selected model=gradient_boosting_stronger threshold=0.440 cv_metrics={"accuracy": 0.8426966292134831, "precision": 0.7970479704797048, "recall": 0.7912087912087912, "f1": 0.7941176470588235, "balanced_accuracy": 0.8329620265838944, "roc_auc": 0.8916660408687744}
+INFO:__main__:Fitting final pipeline on full training set
+INFO:evaluate:Saving metrics to results.json

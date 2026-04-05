@@ -1,0 +1,203 @@
+=== STDOUT ===
+{
+  "accuracy": 0.7932960893854749,
+  "precision": 0.7105263157894737,
+  "recall": 0.782608695652174,
+  "f1": 0.7448275862068966,
+  "balanced_accuracy": 0.791304347826087,
+  "roc_auc": 0.8511198945981555,
+  "selected_model": "gradient_boosting_plateau_recall",
+  "decision_threshold": 0.3695
+}
+
+=== STDERR ===
+INFO:__main__:Starting main training run
+INFO:__main__:Loading dataset from Titanic-Dataset.csv
+INFO:__main__:Beginning candidate model evaluation (count=42)
+INFO:__main__:Evaluating candidate logreg_balanced on training data with 712 samples
+INFO:__main__:Candidate=logreg_balanced threshold=0.432 metrics={"accuracy": 0.8300561797752809, "precision": 0.7550335570469798, "recall": 0.8241758241758241, "f1": 0.7880910683012259, "balanced_accuracy": 0.828944404115247, "roc_auc": 0.8908107837492804}
+INFO:__main__:Evaluating candidate logreg_l1_balanced on training data with 712 samples
+INFO:__main__:Candidate=logreg_l1_balanced threshold=0.586 metrics={"accuracy": 0.8103932584269663, "precision": 0.7555555555555555, "recall": 0.7472527472527473, "f1": 0.7513812154696132, "balanced_accuracy": 0.7984555308017722, "roc_auc": 0.8653658414478459}
+INFO:__main__:Evaluating candidate logreg_l2_balanced on training data with 712 samples
+INFO:__main__:Candidate=logreg_l2_balanced threshold=0.506 metrics={"accuracy": 0.8342696629213483, "precision": 0.7818181818181819, "recall": 0.7875457875457875, "f1": 0.7846715328467153, "balanced_accuracy": 0.8254357639323471, "roc_auc": 0.8902350496883527}
+INFO:__main__:Evaluating candidate logreg_l2_balanced_mid on training data with 712 samples
+INFO:__main__:Candidate=logreg_l2_balanced_mid threshold=0.473 metrics={"accuracy": 0.8314606741573034, "precision": 0.7703180212014135, "recall": 0.7985347985347986, "f1": 0.7841726618705036, "balanced_accuracy": 0.8252355086068071, "roc_auc": 0.8890251737632148}
+INFO:__main__:Evaluating candidate logreg_l2_balanced_high on training data with 712 samples
+INFO:__main__:Candidate=logreg_l2_balanced_high threshold=0.390 metrics={"accuracy": 0.8342696629213483, "precision": 0.7609427609427609, "recall": 0.8278388278388278, "f1": 0.7929824561403509, "balanced_accuracy": 0.833053810274767, "roc_auc": 0.8825502515707527}
+INFO:__main__:Evaluating candidate logreg_l2_balanced_low on training data with 712 samples
+INFO:__main__:Candidate=logreg_l2_balanced_low threshold=0.412 metrics={"accuracy": 0.8286516853932584, "precision": 0.745928338762215, "recall": 0.8388278388278388, "f1": 0.7896551724137931, "balanced_accuracy": 0.8305756506212087, "roc_auc": 0.88960925179604}
+INFO:__main__:Evaluating candidate random_forest_balanced on training data with 712 samples
+INFO:__main__:Candidate=random_forest_balanced threshold=0.474 metrics={"accuracy": 0.8342696629213483, "precision": 0.7574750830564784, "recall": 0.8351648351648352, "f1": 0.794425087108014, "balanced_accuracy": 0.8344389096097524, "roc_auc": 0.8841606381469707}
+INFO:__main__:Evaluating candidate random_forest_mid on training data with 712 samples
+INFO:__main__:Candidate=random_forest_mid threshold=0.447 metrics={"accuracy": 0.8384831460674157, "precision": 0.7581699346405228, "recall": 0.8498168498168498, "f1": 0.8013816925734024, "balanced_accuracy": 0.8406259647717507, "roc_auc": 0.8869725566764292}
+INFO:__main__:Evaluating candidate extra_trees_balanced on training data with 712 samples
+INFO:__main__:Candidate=extra_trees_balanced threshold=0.415 metrics={"accuracy": 0.8314606741573034, "precision": 0.744408945686901, "recall": 0.8534798534798534, "f1": 0.7952218430034129, "balanced_accuracy": 0.8356237536191977, "roc_auc": 0.8853872020159037}
+INFO:__main__:Evaluating candidate extra_trees_mid on training data with 712 samples
+INFO:__main__:Candidate=extra_trees_mid threshold=0.405 metrics={"accuracy": 0.8314606741573034, "precision": 0.7459807073954984, "recall": 0.8498168498168498, "f1": 0.7945205479452054, "balanced_accuracy": 0.8349312039517051, "roc_auc": 0.8872729396647391}
+INFO:__main__:Evaluating candidate gradient_boosting on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting threshold=0.416 metrics={"accuracy": 0.8328651685393258, "precision": 0.7769784172661871, "recall": 0.7912087912087912, "f1": 0.7840290381125227, "balanced_accuracy": 0.8249893614358307, "roc_auc": 0.8948158902600813}
+INFO:__main__:Evaluating candidate gradient_boosting_mid on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_mid threshold=0.422 metrics={"accuracy": 0.8342696629213483, "precision": 0.7859778597785978, "recall": 0.7802197802197802, "f1": 0.7830882352941176, "balanced_accuracy": 0.8240506645973616, "roc_auc": 0.8952205728971105}
+INFO:__main__:Evaluating candidate gradient_boosting_mid_plus on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_mid_plus threshold=0.403 metrics={"accuracy": 0.8342696629213483, "precision": 0.773851590106007, "recall": 0.8021978021978022, "f1": 0.7877697841726619, "balanced_accuracy": 0.8282059626023179, "roc_auc": 0.8956043956043955}
+INFO:__main__:Evaluating candidate gradient_boosting_stronger on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_stronger threshold=0.381 metrics={"accuracy": 0.8384831460674157, "precision": 0.7668918918918919, "recall": 0.8315018315018315, "f1": 0.7978910369068541, "balanced_accuracy": 0.837163216434287, "roc_auc": 0.8967350037965072}
+INFO:__main__:Evaluating candidate gradient_boosting_stronger_alt on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_stronger_alt threshold=0.357 metrics={"accuracy": 0.8328651685393258, "precision": 0.7516339869281046, "recall": 0.8424908424908425, "f1": 0.7944732297063903, "balanced_accuracy": 0.8346850567807287, "roc_auc": 0.896668252021327}
+INFO:__main__:Evaluating candidate gradient_boosting_deeper on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_deeper threshold=0.353 metrics={"accuracy": 0.8342696629213483, "precision": 0.764505119453925, "recall": 0.8205128205128205, "f1": 0.7915194346289752, "balanced_accuracy": 0.8316687109397816, "roc_auc": 0.8978614400026701}
+INFO:__main__:Evaluating candidate gradient_boosting_balanced_edge on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_balanced_edge threshold=0.355 metrics={"accuracy": 0.8328651685393258, "precision": 0.7532894736842105, "recall": 0.8388278388278388, "f1": 0.7937608318890814, "balanced_accuracy": 0.833992507113236, "roc_auc": 0.8962510534264521}
+INFO:__main__:Evaluating candidate gradient_boosting_balanced_plus on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_balanced_plus threshold=0.385 metrics={"accuracy": 0.8370786516853933, "precision": 0.7661016949152543, "recall": 0.8278388278388278, "f1": 0.795774647887324, "balanced_accuracy": 0.8353317146027852, "roc_auc": 0.8975694009862574}
+INFO:__main__:Evaluating candidate gradient_boosting_smooth on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_smooth threshold=0.353 metrics={"accuracy": 0.8370786516853933, "precision": 0.759075907590759, "recall": 0.8424908424908425, "f1": 0.7986111111111112, "balanced_accuracy": 0.8381019132727561, "roc_auc": 0.8971688903351774}
+INFO:__main__:Evaluating candidate gradient_boosting_compact on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_compact threshold=0.367 metrics={"accuracy": 0.8356741573033708, "precision": 0.76, "recall": 0.8351648351648352, "f1": 0.7958115183246073, "balanced_accuracy": 0.8355778617737616, "roc_auc": 0.8979073318481062}
+INFO:__main__:Evaluating candidate gradient_boosting_f1_focus on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_f1_focus threshold=0.420 metrics={"accuracy": 0.8384831460674157, "precision": 0.7883211678832117, "recall": 0.7912087912087912, "f1": 0.7897623400365631, "balanced_accuracy": 0.8295451700918671, "roc_auc": 0.8966682520213272}
+INFO:__main__:Evaluating candidate gradient_boosting_balanced_f1 on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_balanced_f1 threshold=0.377 metrics={"accuracy": 0.8384831460674157, "precision": 0.7668918918918919, "recall": 0.8315018315018315, "f1": 0.7978910369068541, "balanced_accuracy": 0.837163216434287, "roc_auc": 0.8979490517075939}
+INFO:__main__:Evaluating candidate gradient_boosting_ultra_balance on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_ultra_balance threshold=0.409 metrics={"accuracy": 0.8370786516853933, "precision": 0.775438596491228, "recall": 0.8095238095238095, "f1": 0.7921146953405018, "balanced_accuracy": 0.8318689662653216, "roc_auc": 0.8960841739885022}
+INFO:__main__:Evaluating candidate gradient_boosting_ultra_balance_alt on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_ultra_balance_alt threshold=0.412 metrics={"accuracy": 0.8384831460674157, "precision": 0.7841726618705036, "recall": 0.7985347985347986, "f1": 0.7912885662431942, "balanced_accuracy": 0.8309302694268526, "roc_auc": 0.8970061828831759}
+INFO:__main__:Evaluating candidate gradient_boosting_plateau_tuned on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_plateau_tuned threshold=0.377 metrics={"accuracy": 0.8370786516853933, "precision": 0.7625418060200669, "recall": 0.8351648351648352, "f1": 0.7972027972027972, "balanced_accuracy": 0.8367168139377708, "roc_auc": 0.8971772343070749}
+INFO:__main__:Evaluating candidate gradient_boosting_plateau_tuned_alt on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_plateau_tuned_alt threshold=0.428 metrics={"accuracy": 0.8384831460674157, "precision": 0.7925925925925926, "recall": 0.7838827838827839, "f1": 0.7882136279926335, "balanced_accuracy": 0.8281600707568817, "roc_auc": 0.8971188265037923}
+INFO:__main__:Evaluating candidate gradient_boosting_plateau_recall on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_plateau_recall threshold=0.369 metrics={"accuracy": 0.8398876404494382, "precision": 0.7641196013289037, "recall": 0.8424908424908425, "f1": 0.8013937282229965, "balanced_accuracy": 0.8403798176007744, "roc_auc": 0.8970395587707661}
+INFO:__main__:Evaluating candidate gradient_boosting_plateau_precision on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_plateau_precision threshold=0.359 metrics={"accuracy": 0.8356741573033708, "precision": 0.7582781456953642, "recall": 0.8388278388278388, "f1": 0.7965217391304348, "balanced_accuracy": 0.8362704114412542, "roc_auc": 0.8953081846020343}
+INFO:__main__:Evaluating candidate gradient_boosting_balanced_candidate on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_balanced_candidate threshold=0.366 metrics={"accuracy": 0.8370786516853933, "precision": 0.760797342192691, "recall": 0.8388278388278388, "f1": 0.7979094076655052, "balanced_accuracy": 0.8374093636052634, "roc_auc": 0.8967475197543535}
+INFO:__main__:Evaluating candidate gradient_boosting_balanced_candidate_alt on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_balanced_candidate_alt threshold=0.420 metrics={"accuracy": 0.8398876404494382, "precision": 0.7912087912087912, "recall": 0.7912087912087912, "f1": 0.7912087912087912, "balanced_accuracy": 0.8306841222558763, "roc_auc": 0.8970020108972273}
+INFO:__main__:Evaluating candidate hist_gradient_boosting_balanced on training data with 712 samples
+ERROR:__main__:Failed evaluating candidate hist_gradient_boosting_balanced: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 1070, in main
+    score, threshold, cv_metrics = _evaluate_candidate(
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 941, in _evaluate_candidate
+    oof_proba = cross_val_predict(
+                ^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1211, in cross_val_predict
+    predictions = parallel(
+                  ^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1299, in _fit_and_predict
+    estimator.fit(X_train, y_train, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/pipeline.py", line 621, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 566, in fit
+    X, known_categories = self._preprocess_X(X, reset=True)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 276, in _preprocess_X
+    X = validate_data(self, X, **check_X_kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 2902, in validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 981, in check_array
+    array = _ensure_sparse_format(
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 602, in _ensure_sparse_format
+    raise TypeError(
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+INFO:__main__:Evaluating candidate hist_gradient_boosting_smooth on training data with 712 samples
+ERROR:__main__:Failed evaluating candidate hist_gradient_boosting_smooth: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 1070, in main
+    score, threshold, cv_metrics = _evaluate_candidate(
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 941, in _evaluate_candidate
+    oof_proba = cross_val_predict(
+                ^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1211, in cross_val_predict
+    predictions = parallel(
+                  ^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1299, in _fit_and_predict
+    estimator.fit(X_train, y_train, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/pipeline.py", line 621, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 566, in fit
+    X, known_categories = self._preprocess_X(X, reset=True)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 276, in _preprocess_X
+    X = validate_data(self, X, **check_X_kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 2902, in validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 981, in check_array
+    array = _ensure_sparse_format(
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 602, in _ensure_sparse_format
+    raise TypeError(
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+INFO:__main__:Evaluating candidate adaboost on training data with 712 samples
+INFO:__main__:Candidate=adaboost threshold=0.440 metrics={"accuracy": 0.8019662921348315, "precision": 0.7171052631578947, "recall": 0.7985347985347986, "f1": 0.755632582322357, "balanced_accuracy": 0.8013175131626157, "roc_auc": 0.864627399934917}
+INFO:__main__:Evaluating candidate soft_voting_gb_plateau_refined on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_gb_plateau_refined threshold=0.403 metrics={"accuracy": 0.8356741573033708, "precision": 0.7653061224489796, "recall": 0.8241758241758241, "f1": 0.7936507936507936, "balanced_accuracy": 0.8335002127712834, "roc_auc": 0.8960424541290144}
+INFO:__main__:Evaluating candidate soft_voting_gb_plateau_recall on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_gb_plateau_recall threshold=0.386 metrics={"accuracy": 0.8356741573033708, "precision": 0.7582781456953642, "recall": 0.8388278388278388, "f1": 0.7965217391304348, "balanced_accuracy": 0.8362704114412542, "roc_auc": 0.8959423264662444}
+INFO:__main__:Evaluating candidate soft_voting_gb_plateau_plus on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_gb_plateau_plus threshold=0.468 metrics={"accuracy": 0.8384831460674157, "precision": 0.7841726618705036, "recall": 0.7985347985347986, "f1": 0.7912885662431942, "balanced_accuracy": 0.8309302694268526, "roc_auc": 0.8962176775388621}
+INFO:__main__:Evaluating candidate soft_voting_balanced_superblend on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_balanced_superblend threshold=0.391 metrics={"accuracy": 0.8356741573033708, "precision": 0.76, "recall": 0.8351648351648352, "f1": 0.7958115183246073, "balanced_accuracy": 0.8355778617737616, "roc_auc": 0.8958505427753719}
+INFO:__main__:Evaluating candidate soft_voting_gb_ultra_balance on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_gb_ultra_balance threshold=0.447 metrics={"accuracy": 0.8356741573033708, "precision": 0.7727272727272727, "recall": 0.8095238095238095, "f1": 0.7906976744186046, "balanced_accuracy": 0.8307300141013125, "roc_auc": 0.8957921349720894}
+INFO:__main__:Evaluating candidate soft_voting_gb_recall_balance on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_gb_recall_balance threshold=0.462 metrics={"accuracy": 0.8370786516853933, "precision": 0.7813620071684588, "recall": 0.7985347985347986, "f1": 0.7898550724637681, "balanced_accuracy": 0.8297913172628435, "roc_auc": 0.896117549876092}
+INFO:__main__:Evaluating candidate soft_voting_plateau_balanced_max on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_plateau_balanced_max threshold=0.395 metrics={"accuracy": 0.8370786516853933, "precision": 0.7643097643097643, "recall": 0.8315018315018315, "f1": 0.7964912280701755, "balanced_accuracy": 0.836024264270278, "roc_auc": 0.8968351314592772}
+INFO:__main__:Evaluating candidate soft_voting_plateau_balanced_trim on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_plateau_balanced_trim threshold=0.461 metrics={"accuracy": 0.8398876404494382, "precision": 0.7912087912087912, "recall": 0.7912087912087912, "f1": 0.7912087912087912, "balanced_accuracy": 0.8306841222558763, "roc_auc": 0.896217677538862}
+INFO:__main__:Evaluating candidate soft_voting_precision_recall_bridge on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_precision_recall_bridge threshold=0.466 metrics={"accuracy": 0.8370786516853933, "precision": 0.7875457875457875, "recall": 0.7875457875457875, "f1": 0.7875457875457875, "balanced_accuracy": 0.8277136682603653, "roc_auc": 0.8967683796840972}
+INFO:__main__:Selected model=gradient_boosting_plateau_recall threshold=0.369 cv_metrics={"accuracy": 0.8398876404494382, "precision": 0.7641196013289037, "recall": 0.8424908424908425, "f1": 0.8013937282229965, "balanced_accuracy": 0.8403798176007744, "roc_auc": 0.8970395587707661}
+INFO:__main__:Fitting final pipeline on full training set
+INFO:evaluate:Saving metrics to results.json

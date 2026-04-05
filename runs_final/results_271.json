@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.8268156424581006,
+  "precision": 0.7878787878787878,
+  "recall": 0.7536231884057971,
+  "f1": 0.7703703703703704,
+  "balanced_accuracy": 0.813175230566535,
+  "roc_auc": 0.852437417654809,
+  "selected_model": "logreg_l2_balanced",
+  "decision_threshold": 0.5
+}

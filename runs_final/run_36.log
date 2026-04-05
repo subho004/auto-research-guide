@@ -1,0 +1,780 @@
+=== STDOUT ===
+{
+  "accuracy": 0.8044692737430168,
+  "precision": 0.7361111111111112,
+  "recall": 0.7681159420289855,
+  "f1": 0.75177304964539,
+  "balanced_accuracy": 0.7976943346508564,
+  "roc_auc": 0.8549407114624507,
+  "selected_model": "soft_voting_gb_plateau_refined",
+  "decision_threshold": 0.411
+}
+
+=== STDERR ===
+INFO:__main__:Starting main training run
+INFO:__main__:Loading dataset from Titanic-Dataset.csv
+INFO:__main__:Beginning candidate model evaluation (count=28)
+INFO:__main__:Evaluating candidate logreg_balanced on training data with 712 samples
+INFO:__main__:Candidate=logreg_balanced threshold=0.469 metrics={"accuracy": 0.8356741573033708, "precision": 0.7805755395683454, "recall": 0.7948717948717948, "f1": 0.7876588021778584, "balanced_accuracy": 0.8279598154313417, "roc_auc": 0.8878403297537694}
+INFO:__main__:Evaluating candidate logreg_l1_balanced on training data with 712 samples
+INFO:__main__:Candidate=logreg_l1_balanced threshold=0.579 metrics={"accuracy": 0.8160112359550562, "precision": 0.762962962962963, "recall": 0.7545787545787546, "f1": 0.7587476979742173, "balanced_accuracy": 0.8043964387927942, "roc_auc": 0.868536550768897}
+INFO:__main__:Evaluating candidate logreg_l2_balanced on training data with 712 samples
+INFO:__main__:Candidate=logreg_l2_balanced threshold=0.446 metrics={"accuracy": 0.8342696629213483, "precision": 0.773851590106007, "recall": 0.8021978021978022, "f1": 0.7877697841726619, "balanced_accuracy": 0.8282059626023179, "roc_auc": 0.888315936151927}
+INFO:__main__:Evaluating candidate logreg_l2_balanced_mid on training data with 712 samples
+INFO:__main__:Candidate=logreg_l2_balanced_mid threshold=0.460 metrics={"accuracy": 0.8370786516853933, "precision": 0.7875457875457875, "recall": 0.7875457875457875, "f1": 0.7875457875457875, "balanced_accuracy": 0.8277136682603653, "roc_auc": 0.8878903935851543}
+INFO:__main__:Evaluating candidate logreg_l2_balanced_high on training data with 712 samples
+INFO:__main__:Candidate=logreg_l2_balanced_high threshold=0.463 metrics={"accuracy": 0.8455056179775281, "precision": 0.8052434456928839, "recall": 0.7875457875457875, "f1": 0.7962962962962963, "balanced_accuracy": 0.83454738124442, "roc_auc": 0.8858127445826763}
+INFO:__main__:Evaluating candidate logreg_l2_balanced_low on training data with 712 samples
+INFO:__main__:Candidate=logreg_l2_balanced_low threshold=0.455 metrics={"accuracy": 0.8286516853932584, "precision": 0.757679180887372, "recall": 0.8131868131868132, "f1": 0.784452296819788, "balanced_accuracy": 0.8257278029487597, "roc_auc": 0.886555358081554}
+INFO:__main__:Evaluating candidate random_forest_balanced on training data with 712 samples
+INFO:__main__:Candidate=random_forest_balanced threshold=0.527 metrics={"accuracy": 0.8370786516853933, "precision": 0.7875457875457875, "recall": 0.7875457875457875, "f1": 0.7875457875457875, "balanced_accuracy": 0.8277136682603653, "roc_auc": 0.8839019750181483}
+INFO:__main__:Evaluating candidate extra_trees_mid on training data with 712 samples
+INFO:__main__:Candidate=extra_trees_mid threshold=0.406 metrics={"accuracy": 0.8356741573033708, "precision": 0.7516129032258064, "recall": 0.8534798534798534, "f1": 0.7993138936535163, "balanced_accuracy": 0.8390406101112251, "roc_auc": 0.8879988652198219}
+INFO:__main__:Evaluating candidate gradient_boosting_stronger on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_stronger threshold=0.403 metrics={"accuracy": 0.8426966292134831, "precision": 0.7864768683274022, "recall": 0.8095238095238095, "f1": 0.7978339350180506, "balanced_accuracy": 0.836424774921358, "roc_auc": 0.8973691456607173}
+INFO:__main__:Evaluating candidate gradient_boosting_stronger_alt on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_stronger_alt threshold=0.388 metrics={"accuracy": 0.8370786516853933, "precision": 0.7697594501718213, "recall": 0.8205128205128205, "f1": 0.7943262411347518, "balanced_accuracy": 0.8339466152677998, "roc_auc": 0.89756105701436}
+INFO:__main__:Evaluating candidate gradient_boosting_plateau_tuned on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_plateau_tuned threshold=0.415 metrics={"accuracy": 0.8384831460674157, "precision": 0.7904411764705882, "recall": 0.7875457875457875, "f1": 0.7889908256880734, "balanced_accuracy": 0.8288526204243745, "roc_auc": 0.897510993182975}
+INFO:__main__:Evaluating candidate gradient_boosting_plateau_precision on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_plateau_precision threshold=0.392 metrics={"accuracy": 0.8342696629213483, "precision": 0.7758007117437722, "recall": 0.7985347985347986, "f1": 0.7870036101083032, "balanced_accuracy": 0.8275134129348253, "roc_auc": 0.8973441137450249}
+INFO:__main__:Evaluating candidate gradient_boosting_plateau_recall on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_plateau_recall threshold=0.389 metrics={"accuracy": 0.8384831460674157, "precision": 0.7762237762237763, "recall": 0.8131868131868132, "f1": 0.7942754919499105, "balanced_accuracy": 0.8337004680968234, "roc_auc": 0.8973357697731272}
+INFO:__main__:Evaluating candidate gradient_boosting_balanced_plus on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_balanced_plus threshold=0.388 metrics={"accuracy": 0.8398876404494382, "precision": 0.7770034843205574, "recall": 0.8168498168498168, "f1": 0.7964285714285714, "balanced_accuracy": 0.8355319699283252, "roc_auc": 0.898266122639699}
+INFO:__main__:Evaluating candidate gradient_boosting_f1_focus on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_f1_focus threshold=0.404 metrics={"accuracy": 0.8412921348314607, "precision": 0.7877697841726619, "recall": 0.8021978021978022, "f1": 0.79491833030853, "balanced_accuracy": 0.8339007234223635, "roc_auc": 0.898766760953549}
+INFO:__main__:Evaluating candidate gradient_boosting_ultra_balance on training data with 712 samples
+INFO:__main__:Candidate=gradient_boosting_ultra_balance threshold=0.400 metrics={"accuracy": 0.8398876404494382, "precision": 0.7829181494661922, "recall": 0.8058608058608059, "f1": 0.7942238267148014, "balanced_accuracy": 0.8334543209258471, "roc_auc": 0.8967391757824561}
+INFO:__main__:Evaluating candidate hist_gradient_boosting_smooth on training data with 712 samples
+ERROR:__main__:Failed evaluating candidate hist_gradient_boosting_smooth: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 879, in main
+    score, threshold, cv_metrics = _evaluate_candidate(
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 750, in _evaluate_candidate
+    oof_proba = cross_val_predict(
+                ^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1211, in cross_val_predict
+    predictions = parallel(
+                  ^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1299, in _fit_and_predict
+    estimator.fit(X_train, y_train, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/pipeline.py", line 621, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 566, in fit
+    X, known_categories = self._preprocess_X(X, reset=True)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 276, in _preprocess_X
+    X = validate_data(self, X, **check_X_kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 2902, in validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 981, in check_array
+    array = _ensure_sparse_format(
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 602, in _ensure_sparse_format
+    raise TypeError(
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+INFO:__main__:Evaluating candidate hist_gradient_boosting_balanced_plus on training data with 712 samples
+ERROR:__main__:Failed evaluating candidate hist_gradient_boosting_balanced_plus: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 879, in main
+    score, threshold, cv_metrics = _evaluate_candidate(
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 750, in _evaluate_candidate
+    oof_proba = cross_val_predict(
+                ^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1211, in cross_val_predict
+    predictions = parallel(
+                  ^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1299, in _fit_and_predict
+    estimator.fit(X_train, y_train, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/pipeline.py", line 621, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 566, in fit
+    X, known_categories = self._preprocess_X(X, reset=True)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 276, in _preprocess_X
+    X = validate_data(self, X, **check_X_kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 2902, in validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 981, in check_array
+    array = _ensure_sparse_format(
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 602, in _ensure_sparse_format
+    raise TypeError(
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+INFO:__main__:Evaluating candidate hist_gradient_boosting_compact on training data with 712 samples
+ERROR:__main__:Failed evaluating candidate hist_gradient_boosting_compact: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 879, in main
+    score, threshold, cv_metrics = _evaluate_candidate(
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 750, in _evaluate_candidate
+    oof_proba = cross_val_predict(
+                ^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1211, in cross_val_predict
+    predictions = parallel(
+                  ^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1299, in _fit_and_predict
+    estimator.fit(X_train, y_train, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/pipeline.py", line 621, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 566, in fit
+    X, known_categories = self._preprocess_X(X, reset=True)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 276, in _preprocess_X
+    X = validate_data(self, X, **check_X_kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 2902, in validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 981, in check_array
+    array = _ensure_sparse_format(
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 602, in _ensure_sparse_format
+    raise TypeError(
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+INFO:__main__:Evaluating candidate hist_gradient_boosting_shallow on training data with 712 samples
+ERROR:__main__:Failed evaluating candidate hist_gradient_boosting_shallow: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 879, in main
+    score, threshold, cv_metrics = _evaluate_candidate(
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 750, in _evaluate_candidate
+    oof_proba = cross_val_predict(
+                ^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1211, in cross_val_predict
+    predictions = parallel(
+                  ^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1299, in _fit_and_predict
+    estimator.fit(X_train, y_train, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/pipeline.py", line 621, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 566, in fit
+    X, known_categories = self._preprocess_X(X, reset=True)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 276, in _preprocess_X
+    X = validate_data(self, X, **check_X_kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 2902, in validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 981, in check_array
+    array = _ensure_sparse_format(
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 602, in _ensure_sparse_format
+    raise TypeError(
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+INFO:__main__:Evaluating candidate adaboost on training data with 712 samples
+INFO:__main__:Candidate=adaboost threshold=0.436 metrics={"accuracy": 0.800561797752809, "precision": 0.7190635451505016, "recall": 0.7875457875457875, "f1": 0.7517482517482518, "balanced_accuracy": 0.7981009119961284, "roc_auc": 0.8631630328669052}
+INFO:__main__:Evaluating candidate soft_voting_precision_recall_bridge on training data with 712 samples
+ERROR:__main__:Failed evaluating candidate soft_voting_precision_recall_bridge: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+joblib.externals.loky.process_executor._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/externals/loky/process_executor.py", line 490, in _process_worker
+    r = call_item()
+        ^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/externals/loky/process_executor.py", line 291, in __call__
+    return self.fn(*self.args, **self.kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 607, in __call__
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 607, in <listcomp>
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_base.py", line 45, in _fit_single_estimator
+    estimator.fit(X, y, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 566, in fit
+    X, known_categories = self._preprocess_X(X, reset=True)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 276, in _preprocess_X
+    X = validate_data(self, X, **check_X_kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 2902, in validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 981, in check_array
+    array = _ensure_sparse_format(
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 602, in _ensure_sparse_format
+    raise TypeError(
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 879, in main
+    score, threshold, cv_metrics = _evaluate_candidate(
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 750, in _evaluate_candidate
+    oof_proba = cross_val_predict(
+                ^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1211, in cross_val_predict
+    predictions = parallel(
+                  ^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1299, in _fit_and_predict
+    estimator.fit(X_train, y_train, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/pipeline.py", line 621, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_voting.py", line 405, in fit
+    return super().fit(X, transformed_y, **fit_params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_voting.py", line 99, in fit
+    self.estimators_ = Parallel(n_jobs=self.n_jobs)(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 2072, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1682, in _get_outputs
+    yield from self._retrieve()
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1784, in _retrieve
+    self._raise_error_fast()
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1859, in _raise_error_fast
+    error_job.get_result(self.timeout)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 758, in get_result
+    return self._return_or_raise()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 773, in _return_or_raise
+    raise self._result
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+INFO:__main__:Evaluating candidate soft_voting_gb_plateau_refined on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_gb_plateau_refined threshold=0.411 metrics={"accuracy": 0.8426966292134831, "precision": 0.7785467128027682, "recall": 0.8241758241758241, "f1": 0.800711743772242, "balanced_accuracy": 0.8391949735913289, "roc_auc": 0.8954750640399842}
+INFO:__main__:Evaluating candidate soft_voting_hist_gb_balance on training data with 712 samples
+ERROR:__main__:Failed evaluating candidate soft_voting_hist_gb_balance: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+joblib.externals.loky.process_executor._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/externals/loky/process_executor.py", line 490, in _process_worker
+    r = call_item()
+        ^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/externals/loky/process_executor.py", line 291, in __call__
+    return self.fn(*self.args, **self.kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 607, in __call__
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 607, in <listcomp>
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_base.py", line 45, in _fit_single_estimator
+    estimator.fit(X, y, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 566, in fit
+    X, known_categories = self._preprocess_X(X, reset=True)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 276, in _preprocess_X
+    X = validate_data(self, X, **check_X_kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 2902, in validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 981, in check_array
+    array = _ensure_sparse_format(
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 602, in _ensure_sparse_format
+    raise TypeError(
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 879, in main
+    score, threshold, cv_metrics = _evaluate_candidate(
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 750, in _evaluate_candidate
+    oof_proba = cross_val_predict(
+                ^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1211, in cross_val_predict
+    predictions = parallel(
+                  ^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1299, in _fit_and_predict
+    estimator.fit(X_train, y_train, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/pipeline.py", line 621, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_voting.py", line 405, in fit
+    return super().fit(X, transformed_y, **fit_params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_voting.py", line 99, in fit
+    self.estimators_ = Parallel(n_jobs=self.n_jobs)(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 2072, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1682, in _get_outputs
+    yield from self._retrieve()
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1784, in _retrieve
+    self._raise_error_fast()
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1859, in _raise_error_fast
+    error_job.get_result(self.timeout)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 758, in get_result
+    return self._return_or_raise()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 773, in _return_or_raise
+    raise self._result
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+INFO:__main__:Evaluating candidate soft_voting_balanced_superblend on training data with 712 samples
+INFO:__main__:Candidate=soft_voting_balanced_superblend threshold=0.406 metrics={"accuracy": 0.8412921348314607, "precision": 0.7758620689655172, "recall": 0.8241758241758241, "f1": 0.7992895204262878, "balanced_accuracy": 0.8380560214273198, "roc_auc": 0.8957003512812168}
+INFO:__main__:Evaluating candidate soft_voting_hist_bridge_plus on training data with 712 samples
+ERROR:__main__:Failed evaluating candidate soft_voting_hist_bridge_plus: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+joblib.externals.loky.process_executor._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/externals/loky/process_executor.py", line 490, in _process_worker
+    r = call_item()
+        ^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/externals/loky/process_executor.py", line 291, in __call__
+    return self.fn(*self.args, **self.kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 607, in __call__
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 607, in <listcomp>
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_base.py", line 45, in _fit_single_estimator
+    estimator.fit(X, y, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 566, in fit
+    X, known_categories = self._preprocess_X(X, reset=True)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 276, in _preprocess_X
+    X = validate_data(self, X, **check_X_kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 2902, in validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 981, in check_array
+    array = _ensure_sparse_format(
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 602, in _ensure_sparse_format
+    raise TypeError(
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 879, in main
+    score, threshold, cv_metrics = _evaluate_candidate(
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 750, in _evaluate_candidate
+    oof_proba = cross_val_predict(
+                ^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1211, in cross_val_predict
+    predictions = parallel(
+                  ^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1299, in _fit_and_predict
+    estimator.fit(X_train, y_train, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/pipeline.py", line 621, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_voting.py", line 405, in fit
+    return super().fit(X, transformed_y, **fit_params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_voting.py", line 99, in fit
+    self.estimators_ = Parallel(n_jobs=self.n_jobs)(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 2072, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1682, in _get_outputs
+    yield from self._retrieve()
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1784, in _retrieve
+    self._raise_error_fast()
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1859, in _raise_error_fast
+    error_job.get_result(self.timeout)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 758, in get_result
+    return self._return_or_raise()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 773, in _return_or_raise
+    raise self._result
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+INFO:__main__:Evaluating candidate soft_voting_plateau_best_effort on training data with 712 samples
+ERROR:__main__:Failed evaluating candidate soft_voting_plateau_best_effort: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+joblib.externals.loky.process_executor._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/externals/loky/process_executor.py", line 490, in _process_worker
+    r = call_item()
+        ^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/externals/loky/process_executor.py", line 291, in __call__
+    return self.fn(*self.args, **self.kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 607, in __call__
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 607, in <listcomp>
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_base.py", line 45, in _fit_single_estimator
+    estimator.fit(X, y, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 566, in fit
+    X, known_categories = self._preprocess_X(X, reset=True)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 276, in _preprocess_X
+    X = validate_data(self, X, **check_X_kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 2902, in validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 981, in check_array
+    array = _ensure_sparse_format(
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 602, in _ensure_sparse_format
+    raise TypeError(
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 879, in main
+    score, threshold, cv_metrics = _evaluate_candidate(
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 750, in _evaluate_candidate
+    oof_proba = cross_val_predict(
+                ^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1211, in cross_val_predict
+    predictions = parallel(
+                  ^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1299, in _fit_and_predict
+    estimator.fit(X_train, y_train, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/pipeline.py", line 621, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_voting.py", line 405, in fit
+    return super().fit(X, transformed_y, **fit_params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_voting.py", line 99, in fit
+    self.estimators_ = Parallel(n_jobs=self.n_jobs)(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 2072, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1682, in _get_outputs
+    yield from self._retrieve()
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1784, in _retrieve
+    self._raise_error_fast()
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1859, in _raise_error_fast
+    error_job.get_result(self.timeout)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 758, in get_result
+    return self._return_or_raise()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 773, in _return_or_raise
+    raise self._result
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+INFO:__main__:Evaluating candidate soft_voting_balanced_compact on training data with 712 samples
+ERROR:__main__:Failed evaluating candidate soft_voting_balanced_compact: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+joblib.externals.loky.process_executor._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/externals/loky/process_executor.py", line 490, in _process_worker
+    r = call_item()
+        ^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/externals/loky/process_executor.py", line 291, in __call__
+    return self.fn(*self.args, **self.kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 607, in __call__
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 607, in <listcomp>
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_base.py", line 45, in _fit_single_estimator
+    estimator.fit(X, y, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 566, in fit
+    X, known_categories = self._preprocess_X(X, reset=True)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 276, in _preprocess_X
+    X = validate_data(self, X, **check_X_kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 2902, in validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 981, in check_array
+    array = _ensure_sparse_format(
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py", line 602, in _ensure_sparse_format
+    raise TypeError(
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 879, in main
+    score, threshold, cv_metrics = _evaluate_candidate(
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/train.py", line 750, in _evaluate_candidate
+    oof_proba = cross_val_predict(
+                ^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1211, in cross_val_predict
+    predictions = parallel(
+                  ^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/model_selection/_validation.py", line 1299, in _fit_and_predict
+    estimator.fit(X_train, y_train, **fit_params)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/pipeline.py", line 621, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_voting.py", line 405, in fit
+    return super().fit(X, transformed_y, **fit_params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/ensemble/_voting.py", line 99, in fit
+    self.estimators_ = Parallel(n_jobs=self.n_jobs)(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 2072, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1682, in _get_outputs
+    yield from self._retrieve()
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1784, in _retrieve
+    self._raise_error_fast()
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 1859, in _raise_error_fast
+    error_job.get_result(self.timeout)
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 758, in get_result
+    return self._return_or_raise()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/subhajithait/Documents/testing/auto-research-guide/.venv/lib/python3.11/site-packages/joblib/parallel.py", line 773, in _return_or_raise
+    raise self._result
+TypeError: Sparse data was passed for X, but dense data is required. Use '.toarray()' to convert to a dense numpy array.
+INFO:__main__:Selected model=soft_voting_gb_plateau_refined threshold=0.411 cv_metrics={"accuracy": 0.8426966292134831, "precision": 0.7785467128027682, "recall": 0.8241758241758241, "f1": 0.800711743772242, "balanced_accuracy": 0.8391949735913289, "roc_auc": 0.8954750640399842}
+INFO:__main__:Fitting final pipeline on full training set
+INFO:evaluate:Saving metrics to results.json

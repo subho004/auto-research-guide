@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.7932960893854749,
+  "precision": 0.7051282051282052,
+  "recall": 0.7971014492753623,
+  "f1": 0.7482993197278912,
+  "balanced_accuracy": 0.7940052700922267,
+  "roc_auc": 0.8534914361001318,
+  "selected_model": "soft_voting_gb_f1_balanced",
+  "decision_threshold": 0.395
+}
