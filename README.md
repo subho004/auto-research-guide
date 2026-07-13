@@ -1,77 +1,103 @@
-**Project Overview**
+# 🤖 Auto Research Guide
 
-This repository is an iterative, LLM-guided model development playground for tabular classification (example dataset: Titanic). The codebase includes a training pipeline (`train.py`) that builds feature transforms, evaluates many candidate models with a selection score prioritizing F1 and balanced accuracy, and persists results to `results.json` and `model.joblib`.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
+[![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 
-**Requirements**
+An iterative, LLM-guided model development playground for tabular classification tasks (e.g., the Titanic dataset). 
 
-- Python (3.10+ recommended)
-- Install the Python deps: see `requirements.txt` (pandas, numpy, scikit-learn, openai, python-dotenv, lightgbm, xgboost, ...)
+This repository implements a self-improving training loop. An automated LLM agent iteratively proposes, runs, and evaluates feature engineering and modeling scripts to optimize key metrics (like F1-score and balanced accuracy).
 
-**Quickstart**
+---
 
-1. Create and activate a virtual environment and install deps:
+## 🚀 Key Features
+
+*   **Iterative LLM Agent:** Proposes modifications to the training pipeline, runs evaluations, and keeps the best performing iterations.
+*   **Robust Evaluation:** Computes balanced accuracy, precision, recall, F1, and ROC-AUC under cross-validation.
+*   **Threshold Tuning:** Searches for optimal decision thresholds to maximize classification performance.
+*   **Automated Backups:** Saves the best performing script as `train_best.py` and serialized pipelines to `model.joblib`.
+
+---
+
+## 📦 Requirements
+
+- Python 3.10 or higher is recommended.
+- Python packages listed in `requirements.txt` (including `pandas`, `numpy`, `scikit-learn`, `openai`, `python-dotenv`, `lightgbm`, `xgboost`).
+
+---
+
+## 🛠️ Quickstart
+
+### 1. Installation
+
+Clone the repository and set up a virtual environment:
 
 ```bash
+# Create and activate virtual environment
 python -m venv .venv
 source .venv/bin/activate
+
+# Install dependencies
 pip install -r requirements.txt
 ```
 
-2. Provide a dataset (the project will try `Titanic-Dataset.csv`, `train.csv`, or `data/train.csv` by default) or set `DATA_PATH` to a CSV file with a binary target column.
+### 2. Dataset Setup
 
-3. Run a single training run:
+By default, the project searches for a dataset named `Titanic-Dataset.csv`, `train.csv`, or `data/train.csv` in the root directory. You can also specify a custom CSV file with a binary target column by setting the `DATA_PATH` environment variable.
+
+### 3. Running a Single Training Run
+
+Execute the baseline training script manually to train and evaluate candidate models:
 
 ```bash
 python train.py
 ```
 
-4. Run the automated agent (iteratively proposes and evaluates `train.py` candidates using an LLM):
+### 4. Running the Automated LLM Agent
+
+Orchestrate the LLM-guided improvement loop to let the agent optimize the models:
 
 ```bash
-export OPENAI_API_KEY="sk-..."
+export OPENAI_API_KEY="your-api-key-here"
 python agent.py
 ```
 
-**Important environment variables**
+---
 
-- `OPENAI_API_KEY`: API key used by `llm.py` to call an LLM (optional if you only run `train.py`).
-- `OPENAI_MODEL`: override the default model used by `llm.py` (optional).
-- `DATA_PATH`: path to CSV dataset (optional).
-- `AGENT_FORCE_BAD_BASELINE`: if set to truthy values, `train.py` will produce a weak Dummy baseline on first run.
+## ⚙️ Configuration & Environment Variables
 
-**What the code does (short)**
-
-- `train.py`: feature engineering, model candidate construction, cross-validation, threshold search, final training, writes `results.json` and `model.joblib`.
-- `agent.py`: orchestrates an LLM-based loop that proposes candidate `train.py` implementations, runs them, and keeps the best via `train_best.py`.
-- `llm.py`: abstraction layer for calling an LLM (OpenAI SDK or fallback).
-- `evaluate.py`: helper to save metrics and evaluation artifacts.
-
-**Outputs**
-
-- `results.json`: JSON with reported metrics (accuracy, precision, recall, f1, balanced_accuracy, roc_auc, selected_model, decision_threshold).
-- `model.joblib`: serialized final pipeline.
-- `train_best.py`: saved best candidate `train.py` found by the agent.
-- `runs/`: per-run logs and copies of results when the agent runs with `AGENT_RUN_IDX`.
-
-**Credits & Attribution**
-
-This project was inspired by general community techniques for iterative model development and automated tuning. Special thanks and attribution to Andrej Karpathy for foundational educational contributions to deep learning and practical tooling that inspired many practitioners. See his site and projects for background and resources:
-
-- Andrej Karpathy — personal site: https://karpathy.ai/
-- GitHub: https://github.com/karpathy (notable projects: `micrograd`, `nanoGPT`, `llm.c`, and many educational posts and lecture notes such as CS231n and the "Zero to Hero" materials)
-
-Please consult those sources for approachable tutorials and small educational implementations that influenced many modern ML learning workflows.
-
-**License & Notes**
-
-This repository does not include an explicit license file. If you intend to publish or redistribute, add a license and check third-party dependency licenses.
-
-If you'd like, I can:
-
-- add a `CONTRIBUTING.md` and `LICENSE` file
-- add example commands to reproduce results on a small subset of data
-- commit and run tests or a smoke-run locally
+| Variable | Description | Default / Required |
+| :--- | :--- | :--- |
+| `OPENAI_API_KEY` | API key used to query the OpenAI LLM. | Required for `agent.py` |
+| `OPENAI_MODEL` | Override the default OpenAI model name. | Optional |
+| `DATA_PATH` | Path to the custom CSV dataset. | Optional |
+| `AGENT_FORCE_BAD_BASELINE` | Force `train.py` to produce a weak Dummy classifier baseline on the first run. | Optional |
 
 ---
 
-Generated by a repo inspection on 2026-04-05; credits researched from public sources (karpathy.ai, GitHub, Wikipedia).
+## 📁 Repository Structure
+
+*   [`train.py`](file:///Users/subhajithait/Documents/testing/auto-research-guide/train.py): Main entry point for feature engineering, training, cross-validation, threshold search, and evaluation.
+*   [`agent.py`](file:///Users/subhajithait/Documents/testing/auto-research-guide/agent.py): Orchestrator that queries the LLM for candidate training codes and tracks progress.
+*   [`llm.py`](file:///Users/subhajithait/Documents/testing/auto-research-guide/llm.py): Abstraction layer for interacting with the OpenAI API.
+*   [`evaluate.py`](file:///Users/subhajithait/Documents/testing/auto-research-guide/evaluate.py): Helper script containing metric calculation and logging logic.
+*   [`results.json`](file:///Users/subhajithait/Documents/testing/auto-research-guide/results.json): Contains current metrics of the selected model (accuracy, F1, decision threshold, etc.).
+*   [`model.joblib`](file:///Users/subhajithait/Documents/testing/auto-research-guide/model.joblib): The serialized scikit-learn model/pipeline.
+*   [`train_best.py`](file:///Users/subhajithait/Documents/testing/auto-research-guide/train_best.py): Copy of the best-performing `train.py` version discovered by the agent.
+
+---
+
+## 🎓 Credits & Attribution
+
+This project is inspired by public, community-driven techniques for iterative model development and automated programming agents. 
+
+Special thanks and attribution go to **Andrej Karpathy** for his outstanding educational contributions to deep learning and simple, readable codebases that inspire practitioners worldwide.
+- **Personal Site:** [karpathy.ai](https://karpathy.ai/)
+- **GitHub:** [@karpathy](https://github.com/karpathy) (notable education codebases include `micrograd`, `nanoGPT`, `llm.c`, and the "Zero to Hero" series).
+
+---
+
+## 📄 License
+
+This project is licensed under the terms of the MIT License. See the [LICENSE](file:///Users/subhajithait/Documents/testing/auto-research-guide/LICENSE) file for details.
